@@ -1,0 +1,184 @@
+:root { --brand-red: #e11931; --card-glow: rgba(225,25,49,.25); }
+body {
+  font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji';
+  background-color: #ffffff;
+  /* subtle full-page bg image with lighter overlay for more visibility */
+  background-image: linear-gradient(rgba(255,255,255,0.6), rgba(255,255,255,0.65)), url('/KwalityWallss/assets/img/cf523f91358158ec7e2d79b59f4575cf.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+}
+.kw-header .nav-link { color: #333; transition: color .2s ease; }
+.kw-header .nav-link:hover { color: var(--brand-red); }
+/* Red theme navbar */
+.kw-header .navbar { background: var(--brand-red); }
+.kw-header .navbar-brand { color: #fff !important; }
+.kw-header .nav-link { color: #ffedf0; }
+.kw-header .nav-link:hover { color: #ffffff; }
+.kw-header .btn-light { color: var(--brand-red); }
+.kw-header .form-control { border-color: rgba(255,255,255,.4); background: rgba(255,255,255,.9); }
+.kw-header .form-control::placeholder { color: #7a7a7a; }
+.kw-header .dropdown-menu { border: none; box-shadow: 0 .5rem 1rem rgba(0,0,0,.15); }
+.hero {
+  background: url('/KwalityWallss/assets/img/kwality-walls-frozen-desserts-and-ice-cream-shop-thane-west-thane-ice-cream-home-delivery-1ckhoyppdb.avif') center/cover no-repeat;
+  min-height: 60vh;
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+.hero::after { content: ''; position:absolute; inset:0; background: linear-gradient(180deg, rgba(0,0,0,0.15), rgba(0,0,0,0.35)); }
+.hero .content { position: relative; z-index: 1; text-align: center; padding: 2.5rem 1rem; }
+.hero h1 { font-weight: 800; color: #fff; text-shadow: 0 2px 8px rgba(0,0,0,.35); }
+.hero p { color: rgba(255,255,255,0.92); text-shadow: 0 1px 3px rgba(0,0,0,.3); }
+.btn, .card { transition: transform .25s ease, box-shadow .25s ease, filter .25s ease; }
+.btn-candy { background: linear-gradient(45deg, #ff6b6b, #ffd166); border: none; color: #fff; }
+.btn-danger { background-color: var(--brand-red); border-color: var(--brand-red); }
+.btn-outline-danger { color: var(--brand-red); border-color: var(--brand-red); }
+.btn-outline-danger:hover { background-color: var(--brand-red); border-color: var(--brand-red); color:#fff; }
+.btn:hover { transform: translateY(-1px) scale(1.02); box-shadow: 0 .5rem 1rem rgba(0,0,0,.12); }
+.card:hover { transform: translateY(-4px); box-shadow: 0 .75rem 1.25rem rgba(0,0,0,.12), 0 0 0 6px var(--card-glow); }
+.badge-category { background: #ff8fab; }
+.offer-banner { --banner-height: 420px; }
+.offer-banner .carousel-item {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,.15);
+}
+.offer-banner .carousel-item img {
+  width: 100%;
+  height: var(--banner-height);
+  object-fit: cover; /* professional full-bleed look */
+  object-position: center;
+  border-radius: 14px;
+}
+.offer-banner .carousel-item::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 40%, rgba(0,0,0,0.6));
+  z-index: 1;
+  border-radius: 14px;
+}
+.offer-banner .carousel-caption {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  right: 1.5rem;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(12px);
+  color: #333;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  z-index: 2;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  border: 1px solid rgba(255,255,255,0.8);
+}
+.offer-banner .carousel-caption h5 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  color: var(--brand-red);
+}
+.offer-banner .carousel-caption p {
+  margin-bottom: 0;
+  color: #555;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Ken Burns zoom animation */
+@keyframes kenburnsZoom {
+  0% { transform: scale(1.05) translateZ(0); }
+  100% { transform: scale(1.15) translateZ(0); }
+}
+.offer-banner .kenburns { will-change: transform; }
+.offer-banner .carousel-item.active .kenburns { animation: kenburnsZoom 7s ease-out forwards; }
+
+/* Caption slide-up animation */
+@keyframes captionRise {
+  0% { opacity: 0; transform: translateY(24px) scale(0.95); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+.offer-banner .caption-anim { opacity: 0; }
+.offer-banner .carousel-item.active .caption-anim { animation: captionRise .8s ease-out .3s forwards; }
+.kw-footer { background: linear-gradient(180deg, #111, #222); }
+
+/* Category gallery tiles */
+.category-gallery .category-tile {
+  position: relative;
+  display: block;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.category-gallery .category-tile img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: transform .4s ease;
+}
+.category-gallery .category-tile .overlay {
+  position: absolute; inset: 0;
+  display: grid; place-items: center;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(0,0,0,.0), rgba(0,0,0,.45));
+  color: #fff;
+  opacity: 0; transition: opacity .3s ease;
+}
+.category-gallery .category-tile:hover img { transform: scale(1.05); }
+.category-gallery .category-tile:hover .overlay { opacity: 1; }
+.category-gallery .category-tile h4 { font-weight: 700; text-shadow: 0 1px 2px rgba(0,0,0,.4); }
+
+/* Horizontal trending scroller */
+.h-scroll {
+  overflow-x: auto; overflow-y: hidden;
+  padding-bottom: .5rem;
+}
+.h-scroll::-webkit-scrollbar { height: 8px; }
+.h-scroll::-webkit-scrollbar-thumb { background: #ddd; border-radius: 8px; }
+.trend-card { width: 200px; }
+.trend-img-wrap { height: 140px; border-radius: 12px; overflow: hidden; }
+.trend-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s; }
+.trend-card:hover .trend-img-wrap img { transform: scale(1.06); }
+
+/* Fade-in animation utilities */
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(12px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.fade-in { opacity: 0; }
+.animate.fade-in { animation: fadeInUp .6s ease forwards; }
+.animate.fade-in.delay-1 { animation-delay: .1s; }
+.animate.fade-in.delay-2 { animation-delay: .2s; }
+.animate.fade-in.delay-3 { animation-delay: .3s; }
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .btn, .card { transition: none; }
+  .fade-in { opacity: 1; }
+  .offer-banner .carousel-item.active .kenburns, .offer-banner .carousel-item.active .caption-anim { animation: none; opacity: 1; }
+}
+
+/* Navbar toggler on red background */
+.kw-header .navbar-toggler { border-color: rgba(255,255,255,.6); }
+.kw-header .navbar-toggler-icon { filter: invert(1) brightness(200%); }
+
+/* Profile dark theme */
+.profile-dark .kw-main { color: #f1f3f5; background: rgba(0,0,0,0.55); }
+.profile-dark .card { background: #0f0f10; color: #f1f3f5; border: 1px solid rgba(255,255,255,0.06); }
+.profile-dark .form-control, .profile-dark .form-select, .profile-dark textarea {
+  background: #151517; border-color: rgba(255,255,255,0.12); color: #e9ecef;
+}
+.profile-dark .form-control::placeholder { color: #adb5bd; }
+.profile-dark label, .profile-dark h5, .profile-dark h6 { color: #ffffff; }
+.profile-dark a { color: #ffb3bd; }
+.profile-dark a:hover { color: #ffd7dc; }
+.profile-dark .text-muted { color: #cfd3d7 !important; }
+.profile-dark .badge { background: rgba(255,255,255,0.08); }
+.profile-dark .container {
+  background: rgba(0,0,0,0.6);
+  border-radius: 12px;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  backdrop-filter: blur(2px);
+}

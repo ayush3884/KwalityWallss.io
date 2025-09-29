@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logged Out - Kwality Wall's</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="./assets/css/modern-styles.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Header -->
+<header class="kw-header sticky-top shadow-sm">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-danger" href="./index.html">
+        <img src="./assets/img/download.jpg" alt="Kwality Wall's" onerror="this.style.display='none'" style="height:40px;"/>
+        Kwality Wall's
+      </a>
+    </div>
+  </nav>
+</header>
+
+<!-- Logout Section -->
+<section class="py-5" style="min-height: 80vh; background: linear-gradient(135deg, var(--light-red), #fff);">
+  <div class="container">
+    <div class="row justify-content-center align-items-center min-vh-75">
+      <div class="col-lg-6 text-center">
+        
+        <!-- Logout Animation -->
+        <div class="mb-4">
+          <div class="logout-icon" style="font-size: 5rem; color: var(--brand-red); animation: fadeIn 1s;">
+            <i class="bi bi-box-arrow-right"></i>
+          </div>
+        </div>
+        
+        <!-- Logout Message -->
+        <h1 class="display-4 fw-bold mb-3" style="color: var(--brand-red);">Successfully Logged Out</h1>
+        <p class="lead mb-4">
+          Thank you for visiting Kwality Wall's! We hope you enjoyed your sweet experience with us.
+        </p>
+        
+        <!-- Quick Stats -->
+        <div class="card shadow-sm mb-4">
+          <div class="card-body">
+            <div class="row text-center">
+              <div class="col-4">
+                <h5 class="fw-bold" style="color: var(--brand-red);">3</h5>
+                <small class="text-muted">Orders Placed</small>
+              </div>
+              <div class="col-4">
+                <h5 class="fw-bold" style="color: var(--brand-red);">₹850</h5>
+                <small class="text-muted">Total Spent</small>
+              </div>
+              <div class="col-4">
+                <h5 class="fw-bold" style="color: var(--brand-red);">15</h5>
+                <small class="text-muted">Points Earned</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Action Buttons -->
+        <div class="d-flex flex-column flex-md-row gap-3 justify-content-center mb-4">
+          <a href="./login.html" class="btn btn-danger btn-lg">
+            <i class="bi bi-box-arrow-in-right me-2"></i>Login Again
+          </a>
+          <a href="./index.html" class="btn btn-outline-danger btn-lg">
+            <i class="bi bi-house me-2"></i>Continue Browsing
+          </a>
+        </div>
+        
+        <!-- Newsletter Signup -->
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h5 class="fw-bold mb-3">Stay Connected!</h5>
+            <p class="text-muted mb-3">Subscribe to our newsletter and never miss out on sweet deals and new flavors.</p>
+            <div class="input-group">
+              <input type="email" class="form-control" placeholder="Enter your email" id="newsletterEmail">
+              <button class="btn btn-danger" type="button" id="subscribeBtn">
+                <i class="bi bi-envelope me-1"></i>Subscribe
+              </button>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Quick Links -->
+<section class="container mb-5">
+  <div class="text-center mb-4">
+    <h4 class="fw-bold" style="color: var(--brand-red);">Explore More</h4>
+    <p class="text-muted">Discover what makes Kwality Wall's special</p>
+  </div>
+  <div class="row">
+    <div class="col-lg-3 col-md-6 mb-4">
+      <div class="card border-0 shadow-sm h-100 text-center">
+        <div class="card-body">
+          <i class="bi bi-cup-straw display-4 mb-3" style="color: var(--brand-red);"></i>
+          <h6 class="fw-bold">New Flavors</h6>
+          <p class="text-muted small">Try our latest ice cream creations</p>
+          <a href="./products.html" class="btn btn-sm btn-outline-danger">Explore</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-3 col-md-6 mb-4">
+      <div class="card border-0 shadow-sm h-100 text-center">
+        <div class="card-body">
+          <i class="bi bi-gift display-4 mb-3" style="color: var(--brand-red);"></i>
+          <h6 class="fw-bold">Special Offers</h6>
+          <p class="text-muted small">Check out our current promotions</p>
+          <a href="./products.html" class="btn btn-sm btn-outline-danger">View Deals</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-3 col-md-6 mb-4">
+      <div class="card border-0 shadow-sm h-100 text-center">
+        <div class="card-body">
+          <i class="bi bi-people display-4 mb-3" style="color: var(--brand-red);"></i>
+          <h6 class="fw-bold">Our Story</h6>
+          <p class="text-muted small">Learn about our sweet journey</p>
+          <a href="./about.html" class="btn btn-sm btn-outline-danger">Read More</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-3 col-md-6 mb-4">
+      <div class="card border-0 shadow-sm h-100 text-center">
+        <div class="card-body">
+          <i class="bi bi-telephone display-4 mb-3" style="color: var(--brand-red);"></i>
+          <h6 class="fw-bold">Contact Us</h6>
+          <p class="text-muted small">Get in touch with our team</p>
+          <a href="./contact.html" class="btn btn-sm btn-outline-danger">Contact</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Enhanced Footer -->
+<footer class="kw-footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4 mb-4">
+        <h5 class="fw-bold mb-3" style="color: var(--brand-red);">Kwality Wall's</h5>
+        <p class="text-light">Bringing sweetness and joy to every moment with our premium ice creams, cones, sundaes, and desserts.</p>
+        <div class="social-icons mt-3">
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6 mb-4">
+        <h6 class="fw-bold mb-3">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="./index.html" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="./products.html" class="text-light text-decoration-none">Products</a></li>
+          <li><a href="./about.html" class="text-light text-decoration-none">About</a></li>
+          <li><a href="./contact.html" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6 mb-4">
+        <h6 class="fw-bold mb-3">Categories</h6>
+        <ul class="list-unstyled">
+          <li><a href="./products.html" class="text-light text-decoration-none">Ice Creams</a></li>
+          <li><a href="./products.html" class="text-light text-decoration-none">Cones</a></li>
+          <li><a href="./products.html" class="text-light text-decoration-none">Sundaes</a></li>
+          <li><a href="./products.html" class="text-light text-decoration-none">Cakes</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 mb-4">
+        <h6 class="fw-bold mb-3">Contact Info</h6>
+        <p class="text-light mb-2"><i class="bi bi-geo-alt me-2"></i>123 Sweet Street, Ice Cream City</p>
+        <p class="text-light mb-2"><i class="bi bi-telephone me-2"></i>+91 98765 43210</p>
+        <p class="text-light mb-2"><i class="bi bi-envelope me-2"></i>hello@kwalitywalls.com</p>
+      </div>
+    </div>
+    <hr class="border-light">
+    <div class="row">
+      <div class="col-md-6">
+        <p class="text-light mb-0">&copy; 2024 Kwality Wall's. All rights reserved.</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <a href="./privacy.html" class="text-light text-decoration-none me-3">Privacy Policy</a>
+        <a href="./terms.html" class="text-light text-decoration-none">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./assets/js/modern-animations.js"></script>
+
+<script>
+// Logout page functionality
+document.addEventListener('DOMContentLoaded', function() {
+    
+    // Newsletter subscription
+    document.getElementById('subscribeBtn').addEventListener('click', function() {
+        const emailInput = document.getElementById('newsletterEmail');
+        const email = emailInput.value.trim();
+        
+        if (email && isValidEmail(email)) {
+            this.innerHTML = '<i class="bi bi-check-circle me-1"></i>Subscribed!';
+            this.classList.add('btn-success');
+            this.classList.remove('btn-danger');
+            emailInput.value = '';
+            
+            setTimeout(() => {
+                this.innerHTML = '<i class="bi bi-envelope me-1"></i>Subscribe';
+                this.classList.remove('btn-success');
+                this.classList.add('btn-danger');
+            }, 3000);
+        } else {
+            alert('Please enter a valid email address.');
+        }
+    });
+    
+    // Enter key for newsletter
+    document.getElementById('newsletterEmail').addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') {
+            document.getElementById('subscribeBtn').click();
+        }
+    });
+    
+    // Add hover effects to cards
+    document.querySelectorAll('.card').forEach(card => {
+        card.addEventListener('mouseenter', function() {
+            this.style.transform = 'translateY(-5px)';
+        });
+        
+        card.addEventListener('mouseleave', function() {
+            this.style.transform = 'translateY(0)';
+        });
+    });
+    
+    // Auto-redirect after 30 seconds (optional)
+    let countdown = 30;
+    const redirectTimer = setInterval(() => {
+        countdown--;
+        if (countdown <= 0) {
+            clearInterval(redirectTimer);
+            window.location.href = './index.html';
+        }
+    }, 1000);
+    
+    // Clear session data (simulate logout)
+    if (typeof(Storage) !== "undefined") {
+        localStorage.removeItem('userToken');
+        localStorage.removeItem('userData');
+        sessionStorage.clear();
+    }
+});
+
+// Email validation function
+function isValidEmail(email) {
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    return emailRegex.test(email);
+}
+
+// Add fade-in animation
+const style = document.createElement('style');
+style.textContent = `
+    @keyframes fadeIn {
+        from { opacity: 0; transform: scale(0.9); }
+        to { opacity: 1; transform: scale(1); }
+    }
+    
+    .min-vh-75 {
+        min-height: 75vh;
+    }
+    
+    .card {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .card:hover {
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+`;
+document.head.appendChild(style);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopping Cart - Kwality Wall's</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="./assets/css/modern-styles.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Header -->
+<header class="kw-header sticky-top shadow-sm">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-danger" href="./index.html">
+        <img src="./assets/img/download.jpg" alt="Kwality Wall's" onerror="this.style.display='none'" style="height:40px;"/>
+        Kwality Wall's
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarsExample">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="./index.html#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3">
+          <a href="./cart.html" class="btn btn-light position-relative active">
+            <i class="bi bi-bag"></i>
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-count">2</span>
+          </a>
+          <a href="./login.html" class="btn btn-outline-light">Login</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- Cart Hero -->
+<section class="py-5" style="background: linear-gradient(135deg, var(--light-red), #fff);">
+  <div class="container text-center">
+    <h1 class="display-4 fw-bold" style="color: var(--brand-red);">Shopping Cart</h1>
+    <p class="lead">Review your delicious selections</p>
+  </div>
+</section>
+
+<!-- Cart Content -->
+<section class="container my-5">
+  <div class="row">
+    <div class="col-lg-8">
+      <div class="card shadow-sm">
+        <div class="card-header bg-white">
+          <h5 class="mb-0 fw-bold">Cart Items</h5>
+        </div>
+        <div class="card-body" id="cart-items">
+          
+          <!-- Cart Item 1 -->
+          <div class="cart-item row align-items-center py-3 border-bottom" data-price="199" data-id="1">
+            <div class="col-md-2">
+              <img src="./assets/img/images.jpeg" class="img-fluid rounded" alt="Classic Vanilla Tub">
+            </div>
+            <div class="col-md-4">
+              <h6 class="mb-1">Classic Vanilla Tub</h6>
+              <p class="text-muted small mb-0">Rich and creamy vanilla ice cream</p>
+            </div>
+            <div class="col-md-2">
+              <span class="fw-bold" style="color: var(--brand-red);">₹199</span>
+            </div>
+            <div class="col-md-3">
+              <div class="input-group input-group-sm">
+                <button class="btn btn-outline-secondary qty-btn" type="button" data-action="decrease">-</button>
+                <input type="number" class="form-control text-center qty-input" value="1" min="1" max="10">
+                <button class="btn btn-outline-secondary qty-btn" type="button" data-action="increase">+</button>
+              </div>
+            </div>
+            <div class="col-md-1">
+              <button class="btn btn-sm btn-outline-danger remove-item" title="Remove item">
+                <i class="bi bi-trash"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Cart Item 2 -->
+          <div class="cart-item row align-items-center py-3 border-bottom" data-price="89" data-id="2">
+            <div class="col-md-2">
+              <img src="./assets/img/download (3).jpeg" class="img-fluid rounded" alt="Chocolate Fudge Cone">
+            </div>
+            <div class="col-md-4">
+              <h6 class="mb-1">Chocolate Fudge Cone</h6>
+              <p class="text-muted small mb-0">Crispy cone with chocolate fudge</p>
+            </div>
+            <div class="col-md-2">
+              <span class="fw-bold" style="color: var(--brand-red);">₹89</span>
+            </div>
+            <div class="col-md-3">
+              <div class="input-group input-group-sm">
+                <button class="btn btn-outline-secondary qty-btn" type="button" data-action="decrease">-</button>
+                <input type="number" class="form-control text-center qty-input" value="1" min="1" max="10">
+                <button class="btn btn-outline-secondary qty-btn" type="button" data-action="increase">+</button>
+              </div>
+            </div>
+            <div class="col-md-1">
+              <button class="btn btn-sm btn-outline-danger remove-item" title="Remove item">
+                <i class="bi bi-trash"></i>
+              </button>
+            </div>
+          </div>
+
+        </div>
+        <div class="card-footer bg-white">
+          <div class="d-flex justify-content-between align-items-center">
+            <a href="./products.html" class="btn btn-outline-danger">
+              <i class="bi bi-arrow-left me-2"></i>Continue Shopping
+            </a>
+            <button class="btn btn-outline-secondary" id="clear-cart">
+              <i class="bi bi-trash me-2"></i>Clear Cart
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-lg-4">
+      <div class="card shadow-sm">
+        <div class="card-header bg-white">
+          <h5 class="mb-0 fw-bold">Order Summary</h5>
+        </div>
+        <div class="card-body">
+          <div class="d-flex justify-content-between mb-2">
+            <span>Subtotal:</span>
+            <span id="subtotal">₹288</span>
+          </div>
+          <div class="d-flex justify-content-between mb-2">
+            <span>Delivery:</span>
+            <span id="delivery">₹50</span>
+          </div>
+          <div class="d-flex justify-content-between mb-2">
+            <span>Tax (5%):</span>
+            <span id="tax">₹14.40</span>
+          </div>
+          <hr>
+          <div class="d-flex justify-content-between mb-3">
+            <strong>Total:</strong>
+            <strong id="total" style="color: var(--brand-red);">₹352.40</strong>
+          </div>
+          
+          <div class="mb-3">
+            <label for="coupon" class="form-label">Coupon Code</label>
+            <div class="input-group">
+              <input type="text" class="form-control" id="coupon" placeholder="Enter coupon">
+              <button class="btn btn-outline-danger" type="button" id="apply-coupon">Apply</button>
+            </div>
+          </div>
+          
+          <div class="d-grid gap-2">
+            <button class="btn btn-danger btn-lg" id="checkout-btn">
+              <i class="bi bi-credit-card me-2"></i>Proceed to Checkout
+            </button>
+            <button class="btn btn-outline-danger" id="save-later">
+              <i class="bi bi-bookmark me-2"></i>Save for Later
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Recommended Products -->
+      <div class="card shadow-sm mt-4">
+        <div class="card-header bg-white">
+          <h6 class="mb-0 fw-bold">You Might Also Like</h6>
+        </div>
+        <div class="card-body">
+          <div class="row g-2">
+            <div class="col-6">
+              <div class="card border-0">
+                <img src="./assets/img/download (6).jpeg" class="card-img-top" alt="Hot Fudge Sundae">
+                <div class="card-body p-2 text-center">
+                  <h6 class="card-title small">Hot Fudge Sundae</h6>
+                  <p class="card-text small text-muted">₹149</p>
+                  <button class="btn btn-sm btn-outline-danger">Add</button>
+                </div>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="card border-0">
+                <img src="./assets/img/download (8).jpeg" class="card-img-top" alt="Traditional Kulfi">
+                <div class="card-body p-2 text-center">
+                  <h6 class="card-title small">Traditional Kulfi</h6>
+                  <p class="card-text small text-muted">₹69</p>
+                  <button class="btn btn-sm btn-outline-danger">Add</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Empty Cart Message (Hidden by default) -->
+<section class="container my-5 d-none" id="empty-cart">
+  <div class="text-center py-5">
+    <i class="bi bi-bag-x display-1 text-muted"></i>
+    <h3 class="mt-3">Your cart is empty</h3>
+    <p class="text-muted">Looks like you haven't added any items to your cart yet.</p>
+    <a href="./products.html" class="btn btn-danger btn-lg">
+      <i class="bi bi-bag-plus me-2"></i>Start Shopping
+    </a>
+  </div>
+</section>
+
+<!-- Enhanced Footer -->
+<footer class="kw-footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4 mb-4">
+        <h5 class="fw-bold mb-3" style="color: var(--brand-red);">Kwality Wall's</h5>
+        <p class="text-light">Bringing sweetness and joy to every moment with our premium ice creams, cones, sundaes, and desserts.</p>
+        <div class="social-icons mt-3">
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6 mb-4">
+        <h6 class="fw-bold mb-3">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="./index.html" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="./products.html" class="text-light text-decoration-none">Products</a></li>
+          <li><a href="./index.html#about" class="text-light text-decoration-none">About</a></li>
+          <li><a href="./contact.html" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6 mb-4">
+        <h6 class="fw-bold mb-3">Categories</h6>
+        <ul class="list-unstyled">
+          <li><a href="./products.html" class="text-light text-decoration-none">Ice Creams</a></li>
+          <li><a href="./products.html" class="text-light text-decoration-none">Cones</a></li>
+          <li><a href="./products.html" class="text-light text-decoration-none">Sundaes</a></li>
+          <li><a href="./products.html" class="text-light text-decoration-none">Cakes</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4 mb-4">
+        <h6 class="fw-bold mb-3">Contact Info</h6>
+        <p class="text-light mb-2"><i class="bi bi-geo-alt me-2"></i>123 Sweet Street, Ice Cream City</p>
+        <p class="text-light mb-2"><i class="bi bi-telephone me-2"></i>+91 98765 43210</p>
+        <p class="text-light mb-2"><i class="bi bi-envelope me-2"></i>hello@kwalitywalls.com</p>
+      </div>
+    </div>
+    <hr class="border-light">
+    <div class="row">
+      <div class="col-md-6">
+        <p class="text-light mb-0">&copy; 2024 Kwality Wall's. All rights reserved.</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+        <a href="#" class="text-light text-decoration-none">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./assets/js/modern-animations.js"></script>
+
+<script>
+// Cart functionality
+document.addEventListener('DOMContentLoaded', function() {
+    
+    // Quantity controls
+    document.querySelectorAll('.qty-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+            const action = this.getAttribute('data-action');
+            const input = this.parentElement.querySelector('.qty-input');
+            const cartItem = this.closest('.cart-item');
+            let currentValue = parseInt(input.value);
+            
+            if (action === 'increase' && currentValue < 10) {
+                input.value = currentValue + 1;
+            } else if (action === 'decrease' && currentValue > 1) {
+                input.value = currentValue - 1;
+            }
+            
+            updateCartTotals();
+        });
+    });
+    
+    // Quantity input change
+    document.querySelectorAll('.qty-input').forEach(input => {
+        input.addEventListener('change', function() {
+            if (this.value < 1) this.value = 1;
+            if (this.value > 10) this.value = 10;
+            updateCartTotals();
+        });
+    });
+    
+    // Remove item
+    document.querySelectorAll('.remove-item').forEach(btn => {
+        btn.addEventListener('click', function() {
+            if (confirm('Are you sure you want to remove this item?')) {
+                this.closest('.cart-item').remove();
+                updateCartTotals();
+                updateCartCount();
+                
+                // Check if cart is empty
+                if (document.querySelectorAll('.cart-item').length === 0) {
+                    showEmptyCart();
+                }
+            }
+        });
+    });
+    
+    // Clear cart
+    document.getElementById('clear-cart').addEventListener('click', function() {
+        if (confirm('Are you sure you want to clear your cart?')) {
+            document.querySelectorAll('.cart-item').forEach(item => item.remove());
+            showEmptyCart();
+        }
+    });
+    
+    // Apply coupon
+    document.getElementById('apply-coupon').addEventListener('click', function() {
+        const couponInput = document.getElementById('coupon');
+        const couponCode = couponInput.value.trim().toUpperCase();
+        
+        if (couponCode === 'SWEET10') {
+            alert('Coupon applied! 10% discount added.');
+            couponInput.value = '';
+            updateCartTotals(0.1); // 10% discount
+        } else if (couponCode === 'FIRST20') {
+            alert('Coupon applied! 20% discount added.');
+            couponInput.value = '';
+            updateCartTotals(0.2); // 20% discount
+        } else if (couponCode) {
+            alert('Invalid coupon code. Please try again.');
+        }
+    });
+    
+    // Checkout
+    document.getElementById('checkout-btn').addEventListener('click', function() {
+        alert('Redirecting to secure checkout...');
+        // In a real app, this would redirect to checkout page
+    });
+    
+    // Save for later
+    document.getElementById('save-later').addEventListener('click', function() {
+        alert('Cart saved! You can continue shopping and come back later.');
+    });
+    
+    // Recommended products
+    document.querySelectorAll('.card-body .btn-outline-danger').forEach(btn => {
+        btn.addEventListener('click', function() {
+            this.innerHTML = '<i class="bi bi-check"></i> Added';
+            this.classList.add('btn-success');
+            this.classList.remove('btn-outline-danger');
+            
+            setTimeout(() => {
+                this.innerHTML = 'Add';
+                this.classList.remove('btn-success');
+                this.classList.add('btn-outline-danger');
+            }, 2000);
+        });
+    });
+    
+    // Functions
+    function updateCartTotals(discount = 0) {
+        let subtotal = 0;
+        
+        document.querySelectorAll('.cart-item').forEach(item => {
+            const price = parseFloat(item.getAttribute('data-price'));
+            const qty = parseInt(item.querySelector('.qty-input').value);
+            subtotal += price * qty;
+        });
+        
+        const delivery = subtotal > 500 ? 0 : 50; // Free delivery over ₹500
+        const tax = subtotal * 0.05; // 5% tax
+        const discountAmount = subtotal * discount;
+        const total = subtotal + delivery + tax - discountAmount;
+        
+        document.getElementById('subtotal').textContent = `₹${subtotal.toFixed(2)}`;
+        document.getElementById('delivery').textContent = delivery === 0 ? 'Free' : `₹${delivery}`;
+        document.getElementById('tax').textContent = `₹${tax.toFixed(2)}`;
+        document.getElementById('total').textContent = `₹${total.toFixed(2)}`;
+        
+        if (discount > 0) {
+            // Show discount if applied
+            if (!document.getElementById('discount-row')) {
+                const discountRow = document.createElement('div');
+                discountRow.id = 'discount-row';
+                discountRow.className = 'd-flex justify-content-between mb-2 text-success';
+                discountRow.innerHTML = `<span>Discount:</span><span>-₹${discountAmount.toFixed(2)}</span>`;
+                document.getElementById('tax').parentElement.insertAdjacentElement('afterend', discountRow);
+            } else {
+                document.getElementById('discount-row').querySelector('span:last-child').textContent = `-₹${discountAmount.toFixed(2)}`;
+            }
+        }
+    }
+    
+    function updateCartCount() {
+        const count = document.querySelectorAll('.cart-item').length;
+        document.getElementById('cart-count').textContent = count;
+    }
+    
+    function showEmptyCart() {
+        document.querySelector('.container .row').classList.add('d-none');
+        document.getElementById('empty-cart').classList.remove('d-none');
+        document.getElementById('cart-count').textContent = '0';
+    }
+    
+    // Initialize
+    updateCartTotals();
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Classic Vanilla Tub - Kwality Wall's</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="./assets/css/modern-styles.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Header -->
+<header class="kw-header sticky-top shadow-sm">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-danger" href="./index.html">
+        <img src="./assets/img/download.jpg" alt="Kwality Wall's" onerror="this.style.display='none'" style="height:40px;"/>
+        Kwality Wall's
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarsExample">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="./products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3">
+          <a href="./cart.html" class="btn btn-light position-relative">
+            <i class="bi bi-bag"></i>
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+          </a>
+          <a href="./login.html" class="btn btn-outline-light">Login</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- Breadcrumb -->
+<section class="py-3" style="background-color: #f8f9fa;">
+  <div class="container">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a href="./index.html">Home</a></li>
+        <li class="breadcrumb-item"><a href="./products.html">Products</a></li>
+        <li class="breadcrumb-item"><a href="./products.html">Ice Creams</a></li>
+        <li class="breadcrumb-item active">Classic Vanilla Tub</li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- Product Detail -->
+<section class="container my-5">
+  <div class="row">
+    <div class="col-lg-6 mb-4">
+      <!-- Product Images -->
+      <div class="product-gallery">
+        <div class="main-image mb-3">
+          <img src="./assets/img/images.jpeg" class="img-fluid rounded-4 shadow" alt="Classic Vanilla Tub" id="mainProductImage">
+        </div>
+        <div class="thumbnail-images d-flex gap-2">
+          <img src="./assets/img/images.jpeg" class="img-thumbnail thumbnail-img active" width="80" height="80" style="object-fit: cover; cursor: pointer;" alt="View 1">
+          <img src="./assets/img/cf523f91358158ec7e2d79b59f4575cf.jpg" class="img-thumbnail thumbnail-img" width="80" height="80" style="object-fit: cover; cursor: pointer;" alt="View 2">
+          <img src="./assets/img/kwality-walls-ice-cream-distributor.jpg" class="img-thumbnail thumbnail-img" width="80" height="80" style="object-fit: cover; cursor: pointer;" alt="View 3">
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-lg-6">
+      <!-- Product Info -->
+      <div class="product-info">
+        <h1 class="display-5 fw-bold mb-3" style="color: var(--brand-red);">Classic Vanilla Tub</h1>
+        
+        <!-- Rating -->
+        <div class="d-flex align-items-center mb-3">
+          <div class="stars me-2">
+            <i class="bi bi-star-fill text-warning"></i>
+            <i class="bi bi-star-fill text-warning"></i>
+            <i class="bi bi-star-fill text-warning"></i>
+            <i class="bi bi-star-fill text-warning"></i>
+            <i class="bi bi-star-half text-warning"></i>
+          </div>
+          <span class="text-muted">(4.5) 128 reviews</span>
+        </div>
+        
+        <!-- Price -->
+        <div class="price-section mb-4">
+          <span class="h2 fw-bold" style="color: var(--brand-red);">₹199</span>
+          <span class="text-muted text-decoration-line-through ms-2">₹249</span>
+          <span class="badge bg-success ms-2">20% OFF</span>
+        </div>
+        
+        <!-- Description -->
+        <div class="mb-4">
+          <h5 class="fw-bold mb-2">Description</h5>
+          <p class="text-muted">Rich and creamy vanilla ice cream made with real vanilla beans and fresh cream. Perfect for family sharing or special occasions. Our premium vanilla flavor delivers the perfect balance of sweetness and authentic vanilla taste.</p>
+        </div>
+        
+        <!-- Product Details -->
+        <div class="mb-4">
+          <h6 class="fw-bold mb-2">Product Details</h6>
+          <ul class="list-unstyled">
+            <li><strong>Size:</strong> 1 Liter</li>
+            <li><strong>Serves:</strong> 8-10 people</li>
+            <li><strong>Ingredients:</strong> Milk, Cream, Sugar, Vanilla Extract</li>
+            <li><strong>Storage:</strong> Keep frozen at -18°C</li>
+            <li><strong>Shelf Life:</strong> 12 months from manufacture</li>
+          </ul>
+        </div>
+        
+        <!-- Quantity Selector -->
+        <div class="mb-4">
+          <h6 class="fw-bold mb-2">Quantity</h6>
+          <div class="input-group" style="width: 150px;">
+            <button class="btn btn-outline-secondary" type="button" id="decreaseQty">-</button>
+            <input type="number" class="form-control text-center" value="1" min="1" max="10" id="quantity">
+            <button class="btn btn-outline-secondary" type="button" id="increaseQty">+</button>
+          </div>
+        </div>
+        
+        <!-- Action Buttons -->
+        <div class="d-grid gap-2 d-md-flex mb-4">
+          <button class="btn btn-danger btn-lg flex-fill" id="addToCartBtn">
+            <i class="bi bi-bag-plus me-2"></i>Add to Cart
+          </button>
+          <button class="btn btn-outline-danger btn-lg" id="wishlistBtn">
+            <i class="bi bi-heart me-2"></i>Wishlist
+          </button>
+        </div>
+        
+        <!-- Features -->
+        <div class="features">
+          <div class="row text-center">
+            <div class="col-4">
+              <i class="bi bi-truck display-6 mb-2" style="color: var(--brand-red);"></i>
+              <p class="small mb-0">Free Delivery</p>
+            </div>
+            <div class="col-4">
+              <i class="bi bi-shield-check display-6 mb-2" style="color: var(--brand-red);"></i>
+              <p class="small mb-0">Quality Assured</p>
+            </div>
+            <div class="col-4">
+              <i class="bi bi-clock display-6 mb-2" style="color: var(--brand-red);"></i>
+              <p class="small mb-0">30 Min Delivery</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Product Tabs -->
+<section class="container mb-5">
+  <div class="card shadow-sm">
+    <div class="card-header bg-white">
+      <ul class="nav nav-tabs card-header-tabs" id="productTabs">
+        <li class="nav-item">
+          <a class="nav-link active" data-bs-toggle="tab" href="#reviews">Reviews (128)</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-bs-toggle="tab" href="#ingredients">Ingredients</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" data-bs-toggle="tab" href="#nutrition">Nutrition</a>
+        </li>
+      </ul>
+    </div>
+    <div class="card-body">
+      <div class="tab-content">
+        
+        <!-- Reviews Tab -->
+        <div class="tab-pane fade show active" id="reviews">
+          <div class="review-item border-bottom pb-3 mb-3">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <div>
+                <h6 class="mb-0">Priya Sharma</h6>
+                <div class="stars">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                </div>
+              </div>
+              <small class="text-muted">2 days ago</small>
+            </div>
+            <p class="mb-0">Absolutely delicious! The vanilla flavor is rich and authentic. My family loved it. Will definitely order again.</p>
+          </div>
+          
+          <div class="review-item border-bottom pb-3 mb-3">
+            <div class="d-flex justify-content-between align-items-start mb-2">
+              <div>
+                <h6 class="mb-0">Rajesh Kumar</h6>
+                <div class="stars">
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star-fill text-warning"></i>
+                  <i class="bi bi-star text-warning"></i>
+                </div>
+              </div>
+              <small class="text-muted">1 week ago</small>
+            </div>
+            <p class="mb-0">Good quality ice cream. Creamy texture and perfect sweetness. Fast delivery too!</p>
+          </div>
+          
+          <button class="btn btn-outline-danger">Write a Review</button>
+        </div>
+        
+        <!-- Ingredients Tab -->
+        <div class="tab-pane fade" id="ingredients">
+          <h6 class="fw-bold mb-3">Ingredients</h6>
+          <ul>
+            <li>Fresh Milk (45%)</li>
+            <li>Heavy Cream (25%)</li>
+            <li>Sugar (15%)</li>
+            <li>Natural Vanilla Extract (10%)</li>
+            <li>Stabilizers (E412, E410)</li>
+            <li>Emulsifier (E471)</li>
+          </ul>
+          
+          <h6 class="fw-bold mb-3 mt-4">Allergen Information</h6>
+          <p>Contains: Milk and milk products</p>
+          <p>May contain traces of: Nuts, Soy</p>
+        </div>
+        
+        <!-- Nutrition Tab -->
+        <div class="tab-pane fade" id="nutrition">
+          <h6 class="fw-bold mb-3">Nutritional Information (Per 100g)</h6>
+          <table class="table table-striped">
+            <tbody>
+              <tr><td>Energy</td><td>207 kcal</td></tr>
+              <tr><td>Protein</td><td>3.5g</td></tr>
+              <tr><td>Carbohydrates</td><td>20.6g</td></tr>
+              <tr><td>Total Fat</td><td>12.5g</td></tr>
+              <tr><td>Saturated Fat</td><td>7.8g</td></tr>
+              <tr><td>Trans Fat</td><td>0g</td></tr>
+              <tr><td>Cholesterol</td><td>44mg</td></tr>
+              <tr><td>Sodium</td><td>52mg</td></tr>
+              <tr><td>Total Sugar</td><td>18.9g</td></tr>
+            </tbody>
+          </table>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Related Products -->
+<section class="container mb-5">
+  <h3 class="fw-bold mb-4" style="color: var(--brand-red);">You May Also Like</h3>
+  <div class="row">
+    <div class="col-lg-3 col-md-6 mb-4">
+      <div class="card h-100">
+        <img src="./assets/img/cf523f91358158ec7e2d79b59f4575cf.jpg" class="card-img-top" alt="Chocolate Delight">
+        <div class="card-body d-flex flex-column">
+          <h6 class="card-title">Chocolate Delight Tub</h6>
+          <p class="card-text small text-muted">Rich chocolate ice cream</p>
+          <div class="mt-auto">
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold" style="color: var(--brand-red);">₹219</span>
+              <button class="btn btn-sm btn-danger">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6 mb-4">
+      <div class="card h-100">
+        <img src="./assets/img/download (3).jpeg" class="card-img-top" alt="Strawberry Cone">
+        <div class="card-body d-flex flex-column">
+          <h6 class="card-title">Strawberry Cone</h6>
+          <p class="card-text small text-muted">Fresh strawberry flavor</p>
+          <div class="mt-auto">
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold" style="color: var(--brand-red);">₹79</span>
+              <button class="btn btn-sm btn-danger">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6 mb-4">
+      <div class="card h-100">
+        <img src="./assets/img/download (6).jpeg" class="card-img-top" alt="Hot Fudge Sundae">
+        <div class="card-body d-flex flex-column">
+          <h6 class="card-title">Hot Fudge Sundae</h6>
+          <p class="card-text small text-muted">With chocolate sauce</p>
+          <div class="mt-auto">
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold" style="color: var(--brand-red);">₹149</span>
+              <button class="btn btn-sm btn-danger">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-lg-3 col-md-6 mb-4">
+      <div class="card h-100">
+        <img src="./assets/img/download (8).jpeg" class="card-img-top" alt="Traditional Kulfi">
+        <div class="card-body d-flex flex-column">
+          <h6 class="card-title">Traditional Kulfi</h6>
+          <p class="card-text small text-muted">Authentic Indian dessert</p>
+          <div class="mt-auto">
+            <div class="d-flex justify-content-between align-items-center">
+              <span class="fw-bold" style="color: var(--brand-red);">₹69</span>
+              <button class="btn btn-sm btn-danger">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Enhanced Footer -->
+<footer class="kw-footer">
+  <div class="container">
+    <div class="text-center py-3">
+      <p class="text-light mb-0">&copy; 2024 Kwality Wall's. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./assets/js/modern-animations.js"></script>
+
+<script>
+// Product detail functionality
+document.addEventListener('DOMContentLoaded', function() {
+    
+    // Image gallery
+    const thumbnails = document.querySelectorAll('.thumbnail-img');
+    const mainImage = document.getElementById('mainProductImage');
+    
+    thumbnails.forEach(thumb => {
+        thumb.addEventListener('click', function() {
+            thumbnails.forEach(t => t.classList.remove('active'));
+            this.classList.add('active');
+            mainImage.src = this.src;
+        });
+    });
+    
+    // Quantity controls
+    const qtyInput = document.getElementById('quantity');
+    const decreaseBtn = document.getElementById('decreaseQty');
+    const increaseBtn = document.getElementById('increaseQty');
+    
+    decreaseBtn.addEventListener('click', function() {
+        let currentValue = parseInt(qtyInput.value);
+        if (currentValue > 1) {
+            qtyInput.value = currentValue - 1;
+        }
+    });
+    
+    increaseBtn.addEventListener('click', function() {
+        let currentValue = parseInt(qtyInput.value);
+        if (currentValue < 10) {
+            qtyInput.value = currentValue + 1;
+        }
+    });
+    
+    // Add to cart
+    document.getElementById('addToCartBtn').addEventListener('click', function() {
+        const quantity = qtyInput.value;
+        this.innerHTML = '<i class="bi bi-check-circle me-2"></i>Added to Cart';
+        this.classList.add('btn-success');
+        this.classList.remove('btn-danger');
+        
+        setTimeout(() => {
+            this.innerHTML = '<i class="bi bi-bag-plus me-2"></i>Add to Cart';
+            this.classList.remove('btn-success');
+            this.classList.add('btn-danger');
+        }, 2000);
+    });
+    
+    // Wishlist
+    document.getElementById('wishlistBtn').addEventListener('click', function() {
+        const icon = this.querySelector('i');
+        if (icon.classList.contains('bi-heart')) {
+            icon.classList.remove('bi-heart');
+            icon.classList.add('bi-heart-fill');
+            this.classList.add('btn-danger');
+            this.classList.remove('btn-outline-danger');
+        } else {
+            icon.classList.remove('bi-heart-fill');
+            icon.classList.add('bi-heart');
+            this.classList.remove('btn-danger');
+            this.classList.add('btn-outline-danger');
+        }
+    });
+    
+    // Related products add to cart
+    document.querySelectorAll('.card .btn-sm').forEach(btn => {
+        btn.addEventListener('click', function() {
+            this.innerHTML = '<i class="bi bi-check"></i> Added';
+            this.classList.add('btn-success');
+            this.classList.remove('btn-danger');
+            
+            setTimeout(() => {
+                this.innerHTML = 'Add to Cart';
+                this.classList.remove('btn-success');
+                this.classList.add('btn-danger');
+            }, 2000);
+        });
+    });
+});
+
+// Add custom styles for active thumbnail
+const style = document.createElement('style');
+style.textContent = `
+    .thumbnail-img.active {
+        border-color: var(--brand-red) !important;
+        border-width: 2px !important;
+    }
+    .thumbnail-img {
+        transition: all 0.3s ease;
+    }
+    .thumbnail-img:hover {
+        transform: scale(1.05);
+    }
+`;
+document.head.appendChild(style);
+</script>
+
+</body>
+</html>

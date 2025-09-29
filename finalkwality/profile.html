@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Profile - Kwality Wall's</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="./assets/css/modern-styles.css" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Header -->
+<header class="kw-header sticky-top shadow-sm">
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-danger" href="./index.html">
+        <img src="./assets/img/download.jpg" alt="Kwality Wall's" onerror="this.style.display='none'" style="height:40px;"/>
+        Kwality Wall's
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarsExample">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-3">
+          <a href="./cart.html" class="btn btn-light position-relative">
+            <i class="bi bi-bag"></i>
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+          </a>
+          <div class="dropdown">
+            <button class="btn btn-outline-light dropdown-toggle" type="button" data-bs-toggle="dropdown">
+              <i class="bi bi-person-circle me-1"></i>John Doe
+            </button>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item active" href="./profile.html">My Profile</a></li>
+              <li><a class="dropdown-item" href="./login.html">Logout</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- Profile Hero -->
+<section class="py-4" style="background: linear-gradient(135deg, var(--light-red), #fff);">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-8">
+        <h1 class="display-5 fw-bold mb-2" style="color: var(--brand-red);">My Profile</h1>
+        <p class="lead mb-0">Manage your account and preferences</p>
+      </div>
+      <div class="col-md-4 text-md-end">
+        <img src="./assets/img/images.jpeg" class="rounded-circle" width="80" height="80" style="object-fit: cover;" alt="Profile">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Profile Content -->
+<section class="container my-5">
+  <div class="row">
+    
+    <!-- Sidebar -->
+    <div class="col-lg-3 mb-4">
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <div class="text-center mb-3">
+            <img src="./assets/img/images.jpeg" class="rounded-circle mb-2" width="80" height="80" style="object-fit: cover;" alt="Profile">
+            <h6 class="fw-bold mb-0">John Doe</h6>
+            <small class="text-muted">Premium Member</small>
+          </div>
+          <nav class="nav flex-column">
+            <a class="nav-link active" href="#personal-info" data-tab="personal-info">
+              <i class="bi bi-person me-2"></i>Personal Info
+            </a>
+            <a class="nav-link" href="#order-history" data-tab="order-history">
+              <i class="bi bi-clock-history me-2"></i>Order History
+            </a>
+            <a class="nav-link" href="#addresses" data-tab="addresses">
+              <i class="bi bi-geo-alt me-2"></i>Addresses
+            </a>
+            <a class="nav-link" href="#preferences" data-tab="preferences">
+              <i class="bi bi-gear me-2"></i>Preferences
+            </a>
+            <a class="nav-link" href="#security" data-tab="security">
+              <i class="bi bi-shield-lock me-2"></i>Security
+            </a>
+          </nav>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Main Content -->
+    <div class="col-lg-9">
+      
+      <!-- Personal Info Tab -->
+      <div class="tab-content active" id="personal-info">
+        <div class="card shadow-sm">
+          <div class="card-header bg-white">
+            <h5 class="mb-0 fw-bold">Personal Information</h5>
+          </div>
+          <div class="card-body">
+            <form id="personalInfoForm">
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="firstName" class="form-label">First Name</label>
+                  <input type="text" class="form-control" id="firstName" value="John">
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="lastName" class="form-label">Last Name</label>
+                  <input type="text" class="form-control" id="lastName" value="Doe">
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" class="form-control" id="email" value="john.doe@example.com">
+              </div>
+              <div class="mb-3">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input type="tel" class="form-control" id="phone" value="+91 98765 43210">
+              </div>
+              <div class="mb-3">
+                <label for="birthdate" class="form-label">Date of Birth</label>
+                <input type="date" class="form-control" id="birthdate" value="1990-01-15">
+              </div>
+              <button type="submit" class="btn btn-danger">Update Information</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Order History Tab -->
+      <div class="tab-content" id="order-history">
+        <div class="card shadow-sm">
+          <div class="card-header bg-white">
+            <h5 class="mb-0 fw-bold">Order History</h5>
+          </div>
+          <div class="card-body">
+            <div class="order-item border-bottom pb-3 mb-3">
+              <div class="row align-items-center">
+                <div class="col-md-2">
+                  <img src="./assets/img/images.jpeg" class="img-fluid rounded" alt="Order">
+                </div>
+                <div class="col-md-6">
+                  <h6 class="mb-1">Order #KW2024001</h6>
+                  <p class="text-muted small mb-1">Classic Vanilla Tub, Chocolate Cone</p>
+                  <small class="text-muted">Delivered on Dec 15, 2024</small>
+                </div>
+                <div class="col-md-2">
+                  <span class="badge bg-success">Delivered</span>
+                </div>
+                <div class="col-md-2 text-end">
+                  <p class="fw-bold mb-0">₹352.40</p>
+                  <button class="btn btn-sm btn-outline-danger">Reorder</button>
+                </div>
+              </div>
+            </div>
+            
+            <div class="order-item border-bottom pb-3 mb-3">
+              <div class="row align-items-center">
+                <div class="col-md-2">
+                  <img src="./assets/img/download (6).jpeg" class="img-fluid rounded" alt="Order">
+                </div>
+                <div class="col-md-6">
+                  <h6 class="mb-1">Order #KW2024002</h6>
+                  <p class="text-muted small mb-1">Hot Fudge Sundae, Strawberry Cone</p>
+                  <small class="text-muted">Delivered on Dec 10, 2024</small>
+                </div>
+                <div class="col-md-2">
+                  <span class="badge bg-success">Delivered</span>
+                </div>
+                <div class="col-md-2 text-end">
+                  <p class="fw-bold mb-0">₹298.00</p>
+                  <button class="btn btn-sm btn-outline-danger">Reorder</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Addresses Tab -->
+      <div class="tab-content" id="addresses">
+        <div class="card shadow-sm">
+          <div class="card-header bg-white d-flex justify-content-between align-items-center">
+            <h5 class="mb-0 fw-bold">Saved Addresses</h5>
+            <button class="btn btn-sm btn-danger" data-bs-toggle="modal" data-bs-target="#addAddressModal">
+              <i class="bi bi-plus me-1"></i>Add New
+            </button>
+          </div>
+          <div class="card-body">
+            <div class="address-item border rounded p-3 mb-3">
+              <div class="d-flex justify-content-between align-items-start">
+                <div>
+                  <h6 class="fw-bold mb-1">Home <span class="badge bg-danger ms-2">Default</span></h6>
+                  <p class="mb-1">123 Sweet Street, Ice Cream Colony</p>
+                  <p class="mb-1">New Delhi - 110001</p>
+                  <p class="text-muted mb-0">+91 98765 43210</p>
+                </div>
+                <div class="dropdown">
+                  <button class="btn btn-sm btn-outline-secondary dropdown-toggle" data-bs-toggle="dropdown">
+                    <i class="bi bi-three-dots"></i>
+                  </button>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Edit</a></li>
+                    <li><a class="dropdown-item" href="#">Delete</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            
+            <div class="address-item border rounded p-3">
+              <div class="d-flex justify-content-between align-items-start">
+                <div>
+                  <h6 class="fw-bold mb-1">Office</h6>
+                  <p class="mb-1">456 Business Park, Sector 18</p>
+                  <p class="mb-1">Gurgaon - 122001</p>
+                  <p class="text-muted mb-0">+91 98765 43210</p>
+                </div>
+                <div class="dropdown">
+                  <button class="btn btn-sm btn-outline-secondary dropdown-toggle" data-bs-toggle="dropdown">
+                    <i class="bi bi-three-dots"></i>
+                  </button>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Edit</a></li>
+                    <li><a class="dropdown-item" href="#">Delete</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Preferences Tab -->
+      <div class="tab-content" id="preferences">
+        <div class="card shadow-sm">
+          <div class="card-header bg-white">
+            <h5 class="mb-0 fw-bold">Preferences</h5>
+          </div>
+          <div class="card-body">
+            <div class="mb-4">
+              <h6 class="fw-bold mb-3">Notifications</h6>
+              <div class="form-check form-switch mb-2">
+                <input class="form-check-input" type="checkbox" id="emailNotifs" checked>
+                <label class="form-check-label" for="emailNotifs">Email notifications</label>
+              </div>
+              <div class="form-check form-switch mb-2">
+                <input class="form-check-input" type="checkbox" id="smsNotifs" checked>
+                <label class="form-check-label" for="smsNotifs">SMS notifications</label>
+              </div>
+              <div class="form-check form-switch mb-2">
+                <input class="form-check-input" type="checkbox" id="promoNotifs">
+                <label class="form-check-label" for="promoNotifs">Promotional offers</label>
+              </div>
+            </div>
+            
+            <div class="mb-4">
+              <h6 class="fw-bold mb-3">Dietary Preferences</h6>
+              <div class="form-check mb-2">
+                <input class="form-check-input" type="checkbox" id="vegetarian">
+                <label class="form-check-label" for="vegetarian">Vegetarian only</label>
+              </div>
+              <div class="form-check mb-2">
+                <input class="form-check-input" type="checkbox" id="sugarFree">
+                <label class="form-check-label" for="sugarFree">Sugar-free options</label>
+              </div>
+              <div class="form-check mb-2">
+                <input class="form-check-input" type="checkbox" id="nutFree">
+                <label class="form-check-label" for="nutFree">Nut-free products</label>
+              </div>
+            </div>
+            
+            <button class="btn btn-danger">Save Preferences</button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Security Tab -->
+      <div class="tab-content" id="security">
+        <div class="card shadow-sm">
+          <div class="card-header bg-white">
+            <h5 class="mb-0 fw-bold">Security Settings</h5>
+          </div>
+          <div class="card-body">
+            <form id="passwordForm">
+              <div class="mb-3">
+                <label for="currentPassword" class="form-label">Current Password</label>
+                <input type="password" class="form-control" id="currentPassword">
+              </div>
+              <div class="mb-3">
+                <label for="newPassword" class="form-label">New Password</label>
+                <input type="password" class="form-control" id="newPassword">
+              </div>
+              <div class="mb-3">
+                <label for="confirmPassword" class="form-label">Confirm New Password</label>
+                <input type="password" class="form-control" id="confirmPassword">
+              </div>
+              <button type="submit" class="btn btn-danger">Update Password</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- Enhanced Footer -->
+<footer class="kw-footer">
+  <div class="container">
+    <div class="text-center py-3">
+      <p class="text-light mb-0">&copy; 2024 Kwality Wall's. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Tab switching functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const navLinks = document.querySelectorAll('.nav-link[data-tab]');
+    const tabContents = document.querySelectorAll('.tab-content');
+    
+    navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // Remove active class from all nav links and tab contents
+            navLinks.forEach(nl => nl.classList.remove('active'));
+            tabContents.forEach(tc => tc.classList.remove('active'));
+            
+            // Add active class to clicked nav link
+            this.classList.add('active');
+            
+            // Show corresponding tab content
+            const targetTab = this.getAttribute('data-tab');
+            document.getElementById(targetTab).classList.add('active');
+        });
+    });
+    
+    // Form submissions
+    document.getElementById('personalInfoForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Personal information updated successfully!');
+    });
+    
+    document.getElementById('passwordForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const newPassword = document.getElementById('newPassword').value;
+        const confirmPassword = document.getElementById('confirmPassword').value;
+        
+        if (newPassword !== confirmPassword) {
+            alert('Passwords do not match!');
+            return;
+        }
+        
+        alert('Password updated successfully!');
+        this.reset();
+    });
+});
+
+// Add custom styles
+const style = document.createElement('style');
+style.textContent = `
+    .tab-content {
+        display: none;
+    }
+    .tab-content.active {
+        display: block;
+    }
+    .nav-link {
+        color: #666;
+        border-radius: 8px;
+        margin-bottom: 5px;
+    }
+    .nav-link.active {
+        background-color: var(--brand-red);
+        color: white;
+    }
+    .nav-link:hover {
+        background-color: var(--light-red);
+        color: var(--brand-red);
+    }
+    .nav-link.active:hover {
+        background-color: var(--brand-red);
+        color: white;
+    }
+`;
+document.head.appendChild(style);
+</script>
+
+</body>
+</html>
